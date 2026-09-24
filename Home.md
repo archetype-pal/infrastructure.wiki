@@ -1,4 +1,4 @@
-Current know instance of Archetype : 
+## Current know instances of Archetype : 
 
 
 - [MoA instances](https://github.com/archetype-pal/infrastructure/wiki/Models-of-Authority-instances) TODO
